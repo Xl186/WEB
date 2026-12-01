@@ -3,14 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IT Website - Lab 4</title>
+    <title>IT Website - Lab 5</title>
     <link rel="stylesheet" href="./assets/style/index.css">
 </head>
 <body>
 
     <header class="header">
         <div class="container header__container">
+            <button class="burger">
+                <span></span><span></span><span></span>
+            </button>
+
             <a href="#" class="logo">IT WEBSITE</a>
+            
             <nav class="nav">
                 <a href="#">Services</a>
                 <a href="#">Media</a>
@@ -18,8 +23,9 @@
                 <a href="#">FAQ</a>
                 <a href="#">Contacts</a>
             </nav>
-                        <div class="header__contacts">
-                <a href="tel:+77771234567">
+            
+            <div class="header__contacts">
+                <a href="tel:+77771234567" class="header__phone">
                     <img src="./assets/img/phone-icon.png" alt="Телефон" class="contact-icon">
                     +7 (777) 123 45 67
                 </a>
@@ -28,76 +34,248 @@
                     company@mail.com
                 </a>
             </div>
+
+            <!-- ПОЛНОЭКРАННОЕ МЕНЮ -->
+            <div class="mobile-menu" id="mobile-menu">
+                <button class="mobile-menu__close" id="close-menu">
+                    <img src="./assets/img/x.png" alt="Закрыть">
+                </button>
+                
+                <div class="mobile-menu__logo">IT WEBSITE</div>
+                
+                <nav class="mobile-menu__links">
+                    <a href="#">Services</a>
+                    <a href="#">Media</a>
+                    <a href="#">Cases</a>
+                    <a href="#">FAQ</a>
+                    <a href="#">Contacts</a>
+                </nav>
+                
+                <div class="mobile-menu__contacts">
+                    <a href="tel:+71111111111"><img src="./assets/img/phone-icon.png" alt="Phone"> +7 (111) 111 11 11</a>
+                    <a href="tel:+71111111111"><img src="./assets/img/phone-icon.png" alt="Phone"> +7 (111) 111 11 11</a>
+                    <a href="mailto:itcompany@mail.com"><img src="./assets/img/mail-icon.png" alt="Mail"> itcompany@mail.com</a>
+                </div>
+            </div>
+
         </div>
     </header>
 
     <main class="main">
+        <!-- Экран 1: Hero -->
         <section class="hero">
             <div class="hero__content">
                 <h1 class="hero__title">Development of <span class="text-blue">mobile applications</span> and web services of any complexity</h1>
                 <p class="hero__text">We create mobile applications for iOS, Android that transfer your business to mobile applications of your customers' devices</p>
                 
                 <div class="hero__form-box">
-                    <h3>Leave your contacts and we will call you back within 30 minutes</h3>
+                    <h3>Leave your contacts and we will call you back <span class="text-blue">within 30 minutes</span></h3>
+                    
                     <form class="hero__form">
-                        <input type="tel" placeholder="Phone number">
-                        <input type="text" placeholder="Full name">
+                        <div class="form__group">
+                            <label>Phone number</label>
+                            <div class="input-with-flag">
+                                <img src="./assets/img/kz.png" alt="KZ" class="flag-icon">
+                                <input type="tel" placeholder="+ 7 (111) 111-11-11">
+                            </div>
+                        </div>
+                        <div class="form__group">
+                            <label>Full name</label>
+                            <input type="text" placeholder="Иван Иванов">
+                        </div>
                         <button type="submit">Get consultation</button>
                     </form>
                 </div>
             </div>
             
+            <!-- ВОЗВРАЩАЕМ ОДНУ КАРТИНКУ, КАК БЫЛО ИЗНАЧАЛЬНО -->
             <div class="hero__images">
                 <img src="./assets/img/phones.png" alt="Мобильные приложения" class="hero__image">
             </div>
         </section>
+
+        <!-- Экран 2: Full development cycle -->
+        <section class="dev-cycle">
+            <div class="container dev-cycle__container">
+                <div class="dev-cycle__left">
+                    <div class="dev-cycle__header">
+                        <h2 class="dev-cycle__title">Full development cycle</h2>
+                        <p class="dev-cycle__subtitle">We use proven technologies</p>
+                    </div>
+                    
+                    <div class="tech-block">
+                        <h3 class="tech-block__title">Web</h3>
+                        <p class="tech-block__text">PHP <span class="text-blue">/</span> JavaScript <span class="text-blue">/</span> Node.JS <span class="text-blue">/</span> Web Socket <span class="text-blue">/</span> Socket.io <span class="text-blue">/</span> Vue.js <span class="text-blue">/</span> Nuxt <span class="text-blue">/</span> MySQL <span class="text-blue">/</span> Laravel <span class="text-blue">/</span> GO lang <span class="text-blue">/</span> django <span class="text-blue">/</span> Python</p>
+                    </div>
+                    
+                    <div class="tech-block">
+                        <h3 class="tech-block__title">Mobile</h3>
+                        <p class="tech-block__text">Swift <span class="text-blue">/</span> Kotlin <span class="text-blue">/</span> Alamofire <span class="text-blue">/</span> Firebase <span class="text-blue">/</span> CoreData <span class="text-blue">/</span> Room <span class="text-blue">/</span> Realm <span class="text-blue">/</span> Coroutine <span class="text-blue">/</span> RxJava <span class="text-blue">/</span> RxSwift <span class="text-blue">/</span> Unit Test <span class="text-blue">/</span> Navigation</p>
+                    </div>
+                </div>
+                
+                <div class="dev-cycle__right">
+                    <ul class="services-list">
+                        <li class="services-list__item"><span>iOS development</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 18L15 12L9 6" stroke="#2F80ED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></li>
+                        <li class="services-list__item"><span>Android development</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 18L15 12L9 6" stroke="#2F80ED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></li>
+                        <li class="services-list__item"><span>Web development</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 18L15 12L9 6" stroke="#2F80ED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></li>
+                        <li class="services-list__item"><span>UI/UX design</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 18L15 12L9 6" stroke="#2F80ED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></li>
+                        <li class="services-list__item"><span>Testing</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 18L15 12L9 6" stroke="#2F80ED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></li>
+                        <li class="services-list__item"><span>Launch</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 18L15 12L9 6" stroke="#2F80ED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></li>
+                        <li class="services-list__item"><span>IT consulting</span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 18L15 12L9 6" stroke="#2F80ED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Экран 3: Industries -->
+        <section class="industries">
+            <div class="container">
+                <h2 class="industries__title">
+                    Developed more than <span class="text-blue">100</span><br>
+                    projects in <span class="text-blue">15</span> industries
+                </h2>
+                
+                <ul class="industries__grid">
+                    <li class="industries__item"><div class="industries__icon-wrap"><img src="./assets/img/social.png" alt="Social media"></div><span>Social media</span></li>
+                    <li class="industries__item"><div class="industries__icon-wrap"><img src="./assets/img/education.png" alt="Education"></div><span>Education</span></li>
+                    <li class="industries__item"><div class="industries__icon-wrap"><img src="./assets/img/ar.png" alt="AR technology"></div><span>AR technology</span></li>
+                    <li class="industries__item"><div class="industries__icon-wrap"><img src="./assets/img/fitness.png" alt="Fitness and sport"></div><span>Fitness and sport</span></li>
+                    <li class="industries__item"><div class="industries__icon-wrap"><img src="./assets/img/auto.png" alt="Auto, transport"></div><span>Auto, transport</span></li>
+                    <li class="industries__item"><div class="industries__icon-wrap"><img src="./assets/img/tv.png" alt="TV series"></div><span>TV series</span></li>
+                    <li class="industries__item"><div class="industries__icon-wrap"><img src="./assets/img/bank.png" alt="Bank"></div><span>Bank</span></li>
+                    <li class="industries__item"><div class="industries__icon-wrap"><img src="./assets/img/medicine.png" alt="Medicine, health"></div><span>Medicine, health</span></li>
+                    <li class="industries__item"><div class="industries__icon-wrap"><img src="./assets/img/startups.png" alt="Startups"></div><span>Startups</span></li>
+                    <li class="industries__item"><div class="industries__icon-wrap"><img src="./assets/img/construction.png" alt="Construction"></div><span>Construction</span></li>
+                    <li class="industries__item"><div class="industries__icon-wrap"><img src="./assets/img/restaurants.png" alt="Restaurants, food delivery"></div><span>Restaurants, food delivery</span></li>
+                    <li class="industries__item"><div class="industries__icon-wrap"><img src="./assets/img/religion.png" alt="Religion"></div><span>Religion</span></li>
+                    <li class="industries__item"><div class="industries__icon-wrap"><img src="./assets/img/game.png" alt="Game projects"></div><span>Game projects</span></li>
+                    <li class="industries__item"><div class="industries__icon-wrap"><img src="./assets/img/marketplaces.png" alt="Marketplaces"></div><span>Marketplaces</span></li>
+                    <li class="industries__item"><div class="industries__icon-wrap"><img src="./assets/img/online.png" alt="Online courses"></div><span>Online courses</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Экран 4: Projects we are proud of -->
+        <section class="projects">
+            <div class="container projects__container">
+                <h2 class="projects__title">Projects we are proud of</h2>
+                <p class="projects__desc">Our software development company is truly proud of the wonderful clients we have worked with. We enjoy a long-term partnership</p>
+
+                <div class="projects__nav-wrap">
+                    <ul class="projects__tabs">
+                        <li class="projects__tab active">I-teka</li>
+                        <li class="projects__tab">Dauletten</li>
+                        <li class="projects__tab">Guru Bosch</li>
+                        <li class="projects__tab">Santo</li>
+                        <li class="projects__tab">Home Credit Bank</li>
+                        <li class="projects__tab">BI Partners</li>
+                        <li class="projects__tab">Europharma</li>
+                    </ul>
+                </div>
+
+                <div class="projects__content">
+                    <div class="projects__info">
+                        <div class="projects__top-row">
+                            <h3 class="projects__brand">I-teka</h3>
+                            <button class="projects__btn">View 100 more projects</button>
+                        </div>
+                        
+                        <p class="projects__text">The application is designed to search for drugs by availability in pharmacies in cities. During quarantine, the application helped many people, which gives more value.</p>
+                        
+                        <p class="projects__tech">Business analysis <span class="text-blue">/</span> iOS <span class="text-blue">/</span> Android <span class="text-blue">/</span> QA <span class="text-blue">/</span> UI/UX Design</p>
+                        
+                        <div class="projects__tags">
+                            <div class="projects__tag"><img src="./assets/img/place.png" alt="Location"><span>Kazakhstan</span></div>
+                            <div class="projects__tag"><img src="./assets/img/work.png" alt="Medicine"><span>Medicine</span></div>
+                        </div>
+                        
+                        <div class="projects__stats">
+                            <div class="stat-item"><div class="stat-value">400%</div><div class="stat-label">User Growth</div></div>
+                            <div class="stat-item"><div class="stat-value">+ 200 000</div><div class="stat-label">Active Users</div></div>
+                        </div>
+                        
+                        <div class="projects__stores">
+                            <img src="./assets/img/app.png" alt="App Store">
+                            <img src="./assets/img/goog.png" alt="Google Play">
+                        </div>
+                    </div>
+
+                    <div class="projects__image">
+                        <img src="./assets/img/i-teka.png" alt="I-teka app">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Экран 5: Let's discuss Your project -->
+        <section class="discuss">
+            <img src="./assets/img/bg-text.png" alt="" class="discuss__watermark">
+            
+            <div class="container discuss__container">
+                <div class="discuss__text">
+                    <h2 class="discuss__title">Let's discuss<br>Your project</h2>
+                    <p class="discuss__desc">Let's figure out how to create an effective application,<br>its cost and terms of its development</p>
+                </div>
+                
+                <div class="discuss__form-box">
+                    <div class="discuss__inputs">
+                        <div class="discuss__input-group">
+                            <label>Best phone number</label>
+                            <input type="tel" placeholder="+7 (702) 517-11-98">
+                        </div>
+                        <div class="discuss__input-group">
+                            <label>Full name</label>
+                            <input type="text" placeholder="Иван Иванов">
+                        </div>
+                    </div>
+                    <button class="discuss__btn">Discuss the project</button>
+                </div>
+            </div>
+        </section>
     </main>
     
-
     <footer class="footer">
         <div class="footer__container">
             <h2 class="footer__logo">IT WEBSITE</h2>
             
             <div class="footer__grid">
                 <div class="footer__item">
-                    <div class="footer__label">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                        Contact nums
-                    </div>
+                    <div class="footer__label">Contact nums</div>
                     <div class="footer__value">+7 (778) 385 90 26</div>
                 </div>
-
                 <div class="footer__item">
-                    <div class="footer__label">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-                        Post
-                    </div>
+                    <div class="footer__label">Post</div>
                     <div class="footer__value">mail@mail.com</div>
                 </div>
-
                 <div class="footer__item">
-                    <div class="footer__label">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                        Adress
-                    </div>
+                    <div class="footer__label">Adress</div>
                     <div class="footer__value">City city, street st. 90</div>
                 </div>
-
                 <div class="footer__item">
-                    <div class="footer__label">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
-                        Leave a request
-                    </div>
+                    <div class="footer__label">Leave a request</div>
                     <div class="footer__value footer__value--link">Leave a request</div>
                 </div>
             </div>
             
             <div class="footer__bottom">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
                 We work throughout world
             </div>
         </div>
     </footer>
 
+    <script>
+        const burger = document.querySelector('.burger');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const closeMenu = document.getElementById('close-menu');
+
+        burger.addEventListener('click', () => {
+            mobileMenu.classList.add('active');
+        });
+
+        closeMenu.addEventListener('click', () => {
+            mobileMenu.classList.remove('active');
+        });
+    </script>
 </body>
 </html>
