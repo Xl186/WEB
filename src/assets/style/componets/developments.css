@@ -5,8 +5,8 @@
 
 .development__container {
   display: flex;
-  justify-content: space-between;
-  gap: 40px;
+  justify-content: flex-start;
+  gap: 232px;
   max-width: 1224px;
   margin: 0 auto;
   padding: 0 16px;
