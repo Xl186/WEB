@@ -4,8 +4,8 @@
 
   &__container {
     display: flex;
-    justify-content: space-between;
-    gap: 40px;
+    justify-content: flex-start; /* Прижимаем контейнер к левому краю */
+    gap: 232px; /* <--- ВОТ ЭТО РАССТОЯНИЕ МЕЖДУ ТЕКСТОМ И МЕНЮ (регулируй: 80px, 100px, 120px) */
     max-width: 1224px;
     margin: 0 auto;
     padding: 0 16px;
@@ -16,6 +16,13 @@
     display: flex;
     flex-direction: column;
     gap: 32px; 
+    /* Убрали flex-grow и padding, чтобы текст не растягивался */
+  }
+
+  &__nav {
+    width: 233px; 
+    flex-shrink: 0; 
+    /* Убрали margin-left: auto, чтобы меню не улетало вправо */
   }
 
   &__title {
@@ -56,10 +63,7 @@
     margin: 0;
   }
 
-  &__nav {
-    width: 233px; 
-    flex-shrink: 0; 
-  }
+  
 
   &__menu {
     list-style: none;
