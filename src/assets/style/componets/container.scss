@@ -1,8 +1,3 @@
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
 html {
   font-family: 'HelveticaNeueCyr', sans-serif;
 }
@@ -14,10 +9,6 @@ body {
   flex-direction: column;
   color: #111B3A;
   background: #F4F6FB;
-}
-html, body {
-  overflow-x: hidden; /* прячет вылезание вправо */
-  width: 100%;
 }
 
 main {
